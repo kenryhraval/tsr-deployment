@@ -1,0 +1,5 @@
+# Local deployment credentials
+.env
+
+# Database dumps
+import/
